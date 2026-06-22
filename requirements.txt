@@ -1,0 +1,15 @@
+numpy
+opencv-python
+torch
+torchvision
+transformers
+ultralytics
+scikit-learn
+streamlit
+pillow
+scipy
+kagglehub
+yt-dlp
+huggingface_hub
+tqdm
+pyyaml

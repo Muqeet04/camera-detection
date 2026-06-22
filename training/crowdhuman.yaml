@@ -1,0 +1,6 @@
+names:
+  0: person
+path: /home/muqeet/.cache/kagglehub/datasets/menhari/crowd-human-crowd-detection/versions/1/CrowdHuman
+  dataset/dataset
+train: train/images
+val: val/images
